@@ -1,0 +1,28 @@
+[
+  {
+    "id": 1,
+    "category": "Networking",
+    "question": "Which protocol uses TCP port 443?",
+    "choices": [
+      "HTTP",
+      "HTTPS",
+      "FTP",
+      "SSH"
+    ],
+    "answer": "HTTPS",
+    "explanation": "HTTPS uses TCP port 443 for encrypted web traffic."
+  },
+  {
+    "id": 2,
+    "category": "Networking",
+    "question": "Which protocol uses TCP port 22?",
+    "choices": [
+      "SSH",
+      "SMTP",
+      "DNS",
+      "POP3"
+    ],
+    "answer": "SSH",
+    "explanation": "SSH uses TCP port 22 for secure remote administration."
+  }
+]
